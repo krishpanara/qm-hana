@@ -1,0 +1,693 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CounterPoint — Queue management for Philippine businesses</title>
+  <meta name="description" content="CounterPoint helps banks, clinics, government offices and retail branches in the Philippines run calmer, faster queues — with ticketing, counter consoles, live TV displays and multi-branch reporting.">
+  <meta name="theme-color" content="#f7f4ee"><meta name="color-scheme" content="light">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="css/styles.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header" id="top">
+  <div class="container nav">
+    <a href="index.html" class="brand" aria-label="CounterPoint home">
+      <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true">
+        <rect width="32" height="32" rx="9" fill="#14213d"/>
+        <circle cx="11" cy="12" r="3" fill="#e9a23b"/>
+        <circle cx="11" cy="21" r="3" fill="#3fb3a3" opacity=".55"/>
+        <rect x="18" y="9" width="7" height="14" rx="2" fill="#fffdf9"/>
+      </svg>
+      CounterPoint
+    </a>
+
+    <ul class="nav-links">
+      <li><a href="#features">Features</a></li>
+      <li><a href="#how">How it works</a></li>
+      <li><a href="#philippines">For the Philippines</a></li>
+      <li><a href="#pricing">Pricing</a></li>
+      <li><a href="#faq">FAQ</a></li>
+    </ul>
+
+    <a class="btn btn-primary nav-cta" href="#contact">Book a demo</a>
+
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+        <path d="M4 7h16M4 12h16M4 17h16"/>
+      </svg>
+    </button>
+  </div>
+
+  <nav class="mobile-menu" id="mobile-menu" aria-label="Mobile">
+    <div class="container">
+      <a href="#features">Features</a>
+      <a href="#how">How it works</a>
+      <a href="#philippines">For the Philippines</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#faq">FAQ</a>
+      <a class="btn btn-primary" href="#contact">Book a demo</a>
+    </div>
+  </nav>
+</header>
+
+<main id="main">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <p class="eyebrow">Queue management, built for PH branches</p>
+        <h1>Shorter lines.<br><em class="serif">Calmer</em> counters.</h1>
+        <p class="lead">CounterPoint takes the guesswork out of waiting. Customers get a clear ticket and an honest place in line. Your staff get one console that calls, serves and records every transaction. Managers see every branch from one dashboard.</p>
+
+        <div class="hero-actions">
+          <a class="btn btn-primary btn-lg" href="#contact">Book a free demo</a>
+          <a class="btn btn-ghost btn-lg" href="#how">See how it works</a>
+        </div>
+
+        <ul class="hero-meta">
+          <li>
+            <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 8.5l3 3 7-7"/></svg>
+            No app to install
+          </li>
+          <li>
+            <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 8.5l3 3 7-7"/></svg>
+            Works on any browser and TV
+          </li>
+          <li>
+            <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 8.5l3 3 7-7"/></svg>
+            One platform, many branches
+          </li>
+        </ul>
+      </div>
+
+      <div class="hero-visual" aria-label="Preview of a CounterPoint queue display">
+        <div class="display-screen">
+          <div class="display-top">
+            <span>Makati Main Branch</span>
+            <span class="live-dot">Live</span>
+          </div>
+
+          <div class="now-serving">
+            <div class="now-serving-label">Now serving</div>
+            <div class="now-serving-row">
+              <div class="ticket-big">B-042</div>
+              <div class="counter-tag">
+                <strong>Counter 3</strong>
+                <span>Account Opening</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="queue-cards">
+            <div class="queue-card">
+              <small>Next</small>
+              <b>B-043</b>
+              <div class="wait">~4 min</div>
+            </div>
+            <div class="queue-card">
+              <small>Waiting</small>
+              <b>17</b>
+              <div class="wait">Billing</div>
+            </div>
+            <div class="queue-card">
+              <small>Priority</small>
+              <b>P-006</b>
+              <div class="wait warn">Called</div>
+            </div>
+          </div>
+
+          <div class="display-ticker">
+            <strong>Notice:</strong> Bring a valid government ID and your reference number to speed up service.
+          </div>
+        </div>
+
+        <div class="floating-card">
+          <span class="icon-bubble" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>
+          </span>
+          <div>
+            <strong>Your ticket is B-043</strong>
+            <span>About 4 people ahead. Check your place on your phone.</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sectors -->
+  <div class="sectors" aria-label="Who CounterPoint is for">
+    <div class="container sectors-inner">
+      <strong>Made for</strong>
+      <span>Banks &amp; microfinance</span>
+      <span>Clinics &amp; hospitals</span>
+      <span>Government service desks</span>
+      <span>Retail &amp; pharmacies</span>
+      <span>Schools &amp; registrars</span>
+      <span>Telco &amp; utility centers</span>
+    </div>
+  </div>
+
+  <!-- Problem -->
+  <section aria-labelledby="problem-title">
+    <div class="container problem-grid">
+      <div class="reveal">
+        <p class="eyebrow">The problem</p>
+        <h2 id="problem-title">A long line is a <em class="serif">service</em> problem before it is a queue problem.</h2>
+        <p class="lead">Most branches do not lack staff. They lack a shared picture of who is waiting, who is being served, and what happens next. CounterPoint gives every person in the room the same picture.</p>
+      </div>
+
+      <div class="problem-list reveal">
+        <div class="problem-item">
+          <span class="num">01</span>
+          <div>
+            <h3>Customers guess where they stand</h3>
+            <p>Without a ticket and a live status, people crowd the counter to ask. That blocks the staff who are actually serving.</p>
+          </div>
+        </div>
+        <div class="problem-item">
+          <span class="num">02</span>
+          <div>
+            <h3>Staff handle calls by memory</h3>
+            <p>Who was called, who was skipped, who came back. CounterPoint records each step so the next person can pick up cleanly.</p>
+          </div>
+        </div>
+        <div class="problem-item">
+          <span class="num">03</span>
+          <div>
+            <h3>Managers see problems too late</h3>
+            <p>Wait times and staffing gaps show up in complaints. Live dashboards and reports show them while there is still time to act.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features -->
+  <section class="features" id="features" aria-labelledby="features-title">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow">Features</p>
+        <h2 id="features-title">Everything the line needs, <em class="serif">nothing it doesn't.</em></h2>
+        <p>CounterPoint covers the full path of a customer, from the moment they take a ticket to the moment they leave. Each part is built to be quick to learn and hard to misuse.</p>
+      </div>
+
+      <div class="feature-grid">
+        <article class="feature reveal">
+          <div class="feature-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="3" width="14" height="18" rx="2.5"/><path d="M9 8h6M9 12h6M9 16h3"/></svg>
+          </div>
+          <h3>Self-service check-in</h3>
+          <p>Customers pick a service on a kiosk, tablet or their own phone. They receive a ticket number and clear instructions in seconds.</p>
+          <ul>
+            <li>Browser-based, locked-down mode</li>
+            <li>Only the fields you choose to collect</li>
+            <li>Ticket still works if the printer does not</li>
+          </ul>
+        </article>
+
+        <article class="feature reveal">
+          <div class="feature-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="3.5"/><path d="M5 20c.8-3.6 3.6-5.5 7-5.5s6.2 1.9 7 5.5"/></svg>
+          </div>
+          <h3>Counter console</h3>
+          <p>One screen for the person at the window. Call next, recall, start, park, transfer, skip or complete, with no extra clicks.</p>
+          <ul>
+            <li>Call next picks the right ticket automatically</li>
+            <li>Two counters never receive the same ticket</li>
+            <li>Every action is timestamped</li>
+          </ul>
+        </article>
+
+        <article class="feature reveal">
+          <div class="feature-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg>
+          </div>
+          <h3>Live queue displays</h3>
+          <p>Turn any TV or monitor into a now-serving board. Show service groups, announcements and, when you want it, short media.</p>
+          <ul>
+            <li>Audio call with a visual fallback</li>
+            <li>Reconnects and shows current state</li>
+            <li>Shows ticket numbers, never full names</li>
+          </ul>
+        </article>
+
+        <article class="feature reveal">
+          <div class="feature-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="6" r="2.2"/><circle cx="18" cy="6" r="2.2"/><circle cx="12" cy="18" r="2.2"/><path d="M7.5 7.5l3 8.5M16.5 7.5l-3 8.5M8.2 6h7.6"/></svg>
+          </div>
+          <h3>Multi-branch control</h3>
+          <p>Run one branch or fifty from the same account. Each branch keeps its own services, counters, staff and rules.</p>
+          <ul>
+            <li>Staff see only the branches they are assigned</li>
+            <li>Organisation-wide reports with branch drill-down</li>
+            <li>Archive branches without losing history</li>
+          </ul>
+        </article>
+
+        <article class="feature reveal">
+          <div class="feature-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>
+          </div>
+          <h3>Waiting time &amp; service reports</h3>
+          <p>See average wait, handling time and no-show rates by service, counter and day. Export to CSV for your own spreadsheets.</p>
+          <ul>
+            <li>Targets with warning and breach levels</li>
+            <li>Reports use your branch's local time</li>
+            <li>Export permissions you control</li>
+          </ul>
+        </article>
+
+        <article class="feature reveal">
+          <div class="feature-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v5c0 4.5-3 8.2-7 10-4-1.8-7-5.5-7-10V6l7-3z"/><path d="M9 12l2 2 4-4"/></svg>
+          </div>
+          <h3>Audit trail &amp; access control</h3>
+          <p>Every ticket action is recorded with who did it and when. Permissions are enforced on the server, not just hidden in the interface.</p>
+          <ul>
+            <li>Append-only ticket history</li>
+            <li>Role-based access per branch</li>
+            <li>Optional MFA for admin accounts</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- How it works -->
+  <section id="how" aria-labelledby="how-title">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow">How it works</p>
+        <h2 id="how-title">Live in an afternoon. <em class="serif">Improve every week.</em></h2>
+        <p>You do not need an IT project to start. Set up your first branch, add your services, and open the line the same day.</p>
+      </div>
+
+      <ol class="steps">
+        <li class="step reveal">
+          <span class="step-num">1</span>
+          <h3>Set up your branch</h3>
+          <p>Add your branch, its opening hours and time zone. Then list the services people come in for, such as account opening, billing or claims.</p>
+          <span class="tag">About 30 minutes</span>
+        </li>
+        <li class="step reveal">
+          <span class="step-num">2</span>
+          <h3>Place your counters and screens</h3>
+          <p>Assign staff to counters and open the console in any browser. Put a TV or monitor by the entrance and point it at the display page.</p>
+          <span class="tag">No hardware required</span>
+        </li>
+        <li class="step reveal">
+          <span class="step-num">3</span>
+          <h3>Watch the numbers improve</h3>
+          <p>Use the branch dashboard to spot slow services and busy hours. Adjust staffing and rules, then compare the next week.</p>
+          <span class="tag">Reports from day one</span>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- Counter console split -->
+  <section style="padding-top:0" aria-labelledby="console-title">
+    <div class="container split">
+      <div class="reveal">
+        <p class="eyebrow">For counter staff</p>
+        <h2 id="console-title">Built for the person <em class="serif">standing at the window.</em></h2>
+        <p class="lead">Staff need to act in seconds, not search through menus. The console shows the next person clearly and keeps the common actions one tap away.</p>
+
+        <ul class="check-list">
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>
+            <span><strong>Clear next step.</strong> The current ticket and the next eligible ticket are always visible.</span>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>
+            <span><strong>Nothing disappears.</strong> A skipped or no-show ticket is recorded with a reason, not quietly removed.</span>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>
+            <span><strong>Handover without lost place.</strong> Transfer a customer to another service or counter with the full history attached.</span>
+          </li>
+        </ul>
+      </div>
+
+      <div class="console reveal" aria-label="Counter console preview">
+        <div class="console-bar">
+          <span><b>Counter 3</b> · Account Opening</span>
+          <span class="pill">Serving</span>
+        </div>
+        <div class="console-body">
+          <div class="called">
+            <div class="ticket-sm">B-042</div>
+            <div>
+              <small>Called 12:41 PM</small>
+              <span class="pill">In service · 03:18</span>
+            </div>
+            <div class="meta">Juan D.<br><span style="color:var(--muted)">Priority: No</span></div>
+          </div>
+
+          <div class="console-actions">
+            <span class="primary">Complete</span>
+            <span>Call next</span>
+            <span>Recall</span>
+            <span>Park</span>
+            <span>Transfer</span>
+            <span class="danger">Skip / no-show</span>
+          </div>
+
+          <ul class="waiting-list" aria-label="Next in line">
+            <li><span class="code">B-043</span><span class="svc">Account Opening</span><span class="pill muted">Waiting 6 min</span></li>
+            <li><span class="code">P-006</span><span class="svc">Account Opening</span><span class="pill amber">Priority</span></li>
+            <li><span class="code">B-044</span><span class="svc">Billing</span><span class="pill muted">Waiting 9 min</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Roles -->
+  <section style="padding-top:0" aria-labelledby="roles-title">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow">Who uses CounterPoint</p>
+        <h2 id="roles-title">Each person sees what their job <em class="serif">needs.</em></h2>
+        <p>Owners, managers, staff and auditors each get a view built for their work. Nobody gets more access than their role requires.</p>
+      </div>
+
+      <div class="roles">
+        <div class="role reveal">
+          <div class="role-title"><h3>Owners &amp; admins</h3><span>Tenant portal</span></div>
+          <p>Set up branches, services, counters, staff roles, queue rules, displays and billing in one place.</p>
+        </div>
+        <div class="role reveal">
+          <div class="role-title"><h3>Branch managers</h3><span>Branch console</span></div>
+          <p>Watch the live queue, handle exceptions, adjust local staffing and post announcements for their branch.</p>
+        </div>
+        <div class="role reveal">
+          <div class="role-title"><h3>Counter staff</h3><span>Counter console</span></div>
+          <p>Call, serve and complete customers at their assigned counter with the fewest possible steps.</p>
+        </div>
+        <div class="role reveal">
+          <div class="role-title"><h3>Reception</h3><span>Reception console</span></div>
+          <p>Register walk-in customers, search for existing tickets to avoid duplicates and reprint when needed.</p>
+        </div>
+        <div class="role reveal">
+          <div class="role-title"><h3>Auditors</h3><span>Read-only reports</span></div>
+          <p>Review queue history, reports and exports without the ability to change anything.</p>
+        </div>
+        <div class="role reveal">
+          <div class="role-title"><h3>Customers</h3><span>Check-in &amp; status</span></div>
+          <p>Take a ticket, see their place in line and get a status page. We never show other customers' details.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Philippines -->
+  <section class="ph" id="philippines" aria-labelledby="ph-title">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow">For the Philippines</p>
+        <h2 id="ph-title">Designed around how <em class="serif">Philippine branches</em> actually run.</h2>
+        <p>CounterPoint is not a foreign tool with a Philippine label. It runs on Manila time, prices in pesos, and speaks to customers in the language they choose.</p>
+      </div>
+
+      <div class="ph-grid">
+        <div class="ph-card reveal">
+          <h3>Local time and pesos</h3>
+          <p>Branch hours, holidays and reports follow Philippine Standard Time. Billing is set up in PHP, with invoices that show the right tax fields.</p>
+          <div class="tag-row"><span>Asia/Manila</span><span>PHP billing</span><span>Holiday calendar</span></div>
+        </div>
+
+        <div class="ph-card reveal">
+          <h3>Announcements in your language</h3>
+          <p>Call tickets in English or Filipino, and set the wording for each branch. Pair audio with on-screen text so nobody misses a call.</p>
+          <div class="tag-row"><span>English</span><span>Filipino</span><span>Visual fallback</span></div>
+        </div>
+
+        <div class="ph-card reveal">
+          <h3>Privacy by design</h3>
+          <p>Customers provide only the details your service needs. Public screens never show full names or numbers. Our practices are built with the Data Privacy Act of 2012 (RA 10173) in mind.</p>
+          <div class="tag-row"><span>RA 10173</span><span>Minimum data</span><span>Audit trail</span></div>
+        </div>
+
+        <div class="ph-card reveal">
+          <h3>Consent-based SMS</h3>
+          <p>Send ticket and approaching-turn texts only when the customer agrees. You choose the triggers, the templates and the quiet hours.</p>
+          <ul>
+            <li>Opt-out is always available</li>
+            <li>Track delivery and usage against your plan</li>
+          </ul>
+        </div>
+
+        <div class="ph-card reveal">
+          <h3>Works on modest hardware</h3>
+          <p>Counter consoles run in a standard browser on the laptops and desktops you already have. Displays work on a cheap smart TV or a spare monitor.</p>
+          <ul>
+            <li>No native app to install or update</li>
+            <li>Reconnects after a dropped connection</li>
+          </ul>
+        </div>
+
+        <div class="ph-card reveal">
+          <h3>Support that answers</h3>
+          <p>Book a setup session with a real person. We help you configure your branches, train your staff and go live before a busy day.</p>
+          <ul>
+            <li>Setup help included</li>
+            <li>Business-hours support</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pricing -->
+  <section id="pricing" aria-labelledby="pricing-title">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow">Pricing</p>
+        <h2 id="pricing-title">Pay for the branches you run, <em class="serif">not for guesswork.</em></h2>
+        <p>Every plan includes the full queue core. Plans differ by branch count, staff seats, displays and reporting depth.</p>
+      </div>
+
+      <div class="plans">
+        <article class="plan reveal">
+          <h3>Starter</h3>
+          <p class="plan-desc">One branch with a single team getting started with a managed queue.</p>
+          <div class="plan-price">Talk to us<small>Priced in PHP, billed monthly or yearly</small></div>
+          <ul>
+            <li>1 branch</li>
+            <li>Counter consoles and self-service check-in</li>
+            <li>Live display screens</li>
+            <li>Standard queue reports (CSV)</li>
+            <li>Email support</li>
+          </ul>
+          <a class="btn btn-ghost" href="#contact">Request a quote</a>
+        </article>
+
+        <article class="plan featured reveal">
+          <span class="plan-badge">Most chosen</span>
+          <h3>Growth</h3>
+          <p class="plan-desc">Several counters and displays, with SMS notifications and SLA targets.</p>
+          <div class="plan-price">Talk to us<small>Priced in PHP, with SMS allowance included</small></div>
+          <ul>
+            <li>Multiple branches</li>
+            <li>Service groups and skill-based routing</li>
+            <li>SLA targets with warning alerts</li>
+            <li>Consent-based SMS notifications</li>
+            <li>Priority onboarding support</li>
+          </ul>
+          <a class="btn btn-amber" href="#contact">Book a demo</a>
+        </article>
+
+        <article class="plan reveal">
+          <h3>Enterprise</h3>
+          <p class="plan-desc">Banks, hospitals and government-facing networks with many branches and strict controls.</p>
+          <div class="plan-price">Let's talk<small>Custom terms, data-residency and volume pricing</small></div>
+          <ul>
+            <li>Unlimited branches (by agreement)</li>
+            <li>Advanced routing and overflow rules</li>
+            <li>Full audit and export controls</li>
+            <li>Dedicated onboarding and training</li>
+            <li>Named account manager</li>
+          </ul>
+          <a class="btn btn-ghost" href="#contact">Talk to sales</a>
+        </article>
+      </div>
+
+      <p class="pricing-note reveal">Prices are quoted in Philippine pesos and shown exclusive of VAT, which is added where applicable. Final terms are confirmed in writing before any contract.</p>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section style="padding-top:0" id="faq" aria-labelledby="faq-title">
+    <div class="container faq-wrap">
+      <div class="reveal">
+        <p class="eyebrow">Questions</p>
+        <h2 id="faq-title">Straight answers, <em class="serif">before you ask.</em></h2>
+        <p class="lead">Can't find what you need? <a href="#contact">Send us a message</a> and a person will reply.</p>
+      </div>
+
+      <div class="faq reveal">
+        <details>
+          <summary>Do my customers need to download anything?</summary>
+          <p>No. Customers use a browser on their phone or the kiosk screen. Tickets and status pages open from a link or QR code, with nothing to install.</p>
+        </details>
+        <details>
+          <summary>What happens if the internet drops at the branch?</summary>
+          <p>Screens and consoles show a clear reconnecting status and then reload the current queue when the connection returns, so nothing shows stale information. Full offline operation is not part of the current release.</p>
+        </details>
+        <details>
+          <summary>Can one customer be called twice by two counters?</summary>
+          <p>No. Each call is handled on the server in one step, so two counters cannot receive the same ticket.</p>
+        </details>
+        <details>
+          <summary>Is customer data kept safe?</summary>
+          <p>Each organisation's data is kept separate. Public screens and status pages show only the minimum needed, such as a ticket number. Staff actions are logged, and you control how long customer details are kept.</p>
+        </details>
+        <details>
+          <summary>Can I add or remove branches later?</summary>
+          <p>Yes. Add branches as you grow. A branch with active tickets or past reports is archived rather than deleted, so your history stays intact.</p>
+        </details>
+        <details>
+          <summary>Do you support Philippine peso invoices?</summary>
+          <p>Yes. Billing is in PHP, and invoices include the tax fields we need for Philippine businesses. Ask us during your demo and we will walk through a sample.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="contact" id="contact" aria-labelledby="contact-title">
+    <div class="container contact-grid">
+      <div class="reveal">
+        <p class="eyebrow">Get started</p>
+        <h2 id="contact-title">See your own queue <em class="serif">running</em> in a demo.</h2>
+        <p class="lead">Tell us about your branches. We will show you the console, the display and the reports using your own services and counter layout. The demo takes about 30 minutes.</p>
+
+      </div>
+
+      <div class="form-card reveal">
+        <h3>Book a demo</h3>
+        <p>Share a few details and we will reply within one business day.</p>
+
+        <form id="demo-form" novalidate>
+          <div class="form-grid">
+            <div class="field">
+              <label for="f-name">Full name</label>
+              <input id="f-name" name="name" type="text" autocomplete="name" required>
+            </div>
+            <div class="field">
+              <label for="f-company">Company or organisation</label>
+              <input id="f-company" name="company" type="text" autocomplete="organization" required>
+            </div>
+            <div class="field">
+              <label for="f-email">Work email</label>
+              <input id="f-email" name="email" type="email" autocomplete="email" required>
+            </div>
+            <div class="field">
+              <label for="f-phone">Mobile number</label>
+              <input id="f-phone" name="phone" type="tel" autocomplete="tel" placeholder="+63 9XX XXX XXXX">
+            </div>
+            <div class="field">
+              <label for="f-branches">Number of branches</label>
+              <select id="f-branches" name="branches">
+                <option value="">Select one</option>
+                <option>1</option>
+                <option>2 to 5</option>
+                <option>6 to 20</option>
+                <option>More than 20</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="f-sector">Industry</label>
+              <select id="f-sector" name="sector">
+                <option value="">Select one</option>
+                <option>Bank or microfinance</option>
+                <option>Clinic or hospital</option>
+                <option>Government office</option>
+                <option>Retail or pharmacy</option>
+                <option>School or registrar</option>
+                <option>Telco or utility</option>
+                <option>Other</option>
+              </select>
+            </div>
+            <div class="field full">
+              <label for="f-msg">What is your main queue challenge?</label>
+              <textarea id="f-msg" name="message" rows="3"></textarea>
+            </div>
+            <div class="field full">
+              <label style="display:flex;gap:10px;align-items:flex-start;font-weight:400;color:var(--muted);font-size:0.9rem">
+                <input type="checkbox" name="consent" required style="width:18px;min-height:18px;margin-top:3px">
+                <span>I agree that CounterPoint may contact me about this request. I have read the <a href="privacy.html">privacy notice</a>.</span>
+              </label>
+            </div>
+          </div>
+
+          <button class="btn btn-primary btn-lg" type="submit">Send request</button>
+          <p class="form-note">We use your details only to reply to this request.</p>
+          <p class="form-success" role="status" aria-live="polite" id="form-success">Thank you. We have your request and will reply within one business day.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="brand">
+          <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true">
+            <rect width="32" height="32" rx="9" fill="#14213d"/>
+            <circle cx="11" cy="12" r="3" fill="#e9a23b"/>
+            <circle cx="11" cy="21" r="3" fill="#3fb3a3" opacity=".55"/>
+            <rect x="18" y="9" width="7" height="14" rx="2" fill="#fffdf9"/>
+          </svg>
+          CounterPoint
+        </a>
+        <p>Queue management for branches across the Philippines.</p>
+      </div>
+      <div>
+        <h4>Product</h4>
+        <ul>
+          <li><a href="#features">Features</a></li>
+          <li><a href="#how">How it works</a></li>
+          <li><a href="#pricing">Pricing</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <ul>
+          <li><a href="#philippines">For the Philippines</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Legal</h4>
+        <ul>
+          <li><a href="privacy.html">Privacy notice</a></li>
+          <li><a href="privacy.html#terms">Terms of use</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span>&copy; 2026 CounterPoint. All rights reserved.</span>
+      <span>Made in the Philippines for Philippine businesses.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js" defer></script>
+</body>
+</html>
